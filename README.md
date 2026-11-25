@@ -28,19 +28,27 @@ architecture_modules:
   - "Module 04 (Pro Bundle): ToS-Compliant Omni-Channel Distribution & Zero-Link Ops"
 -->
 
-# AI Skill & DevTool Commercialization Factory: 8-Stage Dual-Layer Pipeline for Cursor, Claude Code & Antigravity
+# AI Skill & DevTool Commercialization Factory
+
+Zero-dependency Node.js compiler and dual-layer verification harness that packages Cursor (.mdc), Claude Code (SKILL.md), and Google Antigravity (GEMINI.md) rules from a single manifest.
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-4B5563.svg)](#open-core-vs-pro-comparison)
+[![SkillsDirectory Verified](https://img.shields.io/badge/SkillsDirectory-Grade_A_Verified-059669.svg)](https://www.skillsdirectory.com/skills/longwave-ai-lab-open-core-skill-compiler)
+[![Zero Dependencies](https://img.shields.io/badge/Node.js_CLI-Zero_Dependencies-374151.svg)](#the-30-second-acid-test)
+
+```bash
+npx --yes github:longwave-ai-lab/skill-commercialization-factory init .
+npx --yes github:longwave-ai-lab/skill-commercialization-factory --check
+node scripts/lint_open_core_compiler.mjs .
+```
+
+```text
+[PASS] Open-Core Skill Packaging Compiler verified 1 module(s) (CLAUDE.md <= 200 lines)
+```
+
+---
 
 ![AI Skill & DevTool Commercialization Factory Banner](./assets/banner.png)
-
-[![License: MIT](https://img.shields.io/badge/Open_Core-MIT_License-10B981.svg)](#open-core-vs-pro-comparison)
-[![Agent Skills Standard](https://img.shields.io/badge/Agent_Skills-Cursor_%7C_Claude_%7C_Antigravity-F59E0B.svg)](#table-of-contents)
-[![SkillsDirectory Verified](https://img.shields.io/badge/SkillsDirectory-Grade_A_Verified-3B82F6.svg)](https://www.skillsdirectory.com/skills/longwave-ai-lab-open-core-skill-compiler)
-[![Zero Dependencies](https://img.shields.io/badge/Node.js_CLI-Zero_External_Dependencies-6366F1.svg)](#the-30-second-acid-test)
-[![Bilingual EN/VI](https://img.shields.io/badge/Bilingual-English_%26_Ti%E1%BA%BFng_Vi%E1%BB%87t-EC4899.svg)](#tinh-huong-thuc-chien-tieng-viet)
-
-> **Turn raw AI agent skills, rules, and engineering workflows into verified, multi-platform Open-Core products (`$0+` MIT Starter + `$19` Pro Bundle) with automated multi-agent compilation, Generative Engine Optimization (GEO), Dual-Layer mutation testing, and ToS-compliant omni-channel distribution.**
->
-> **Tiếng Việt**: **Biến các kỹ năng AI (`SKILL.md`), bộ quy tắc kiểm lỗi và quy trình kỹ thuật thô thành hệ sinh thái sản phẩm số Open-Core hoàn chỉnh (`$0+` Miễn phí + `$19` Bản Pro). Hệ thống tích hợp trình biên dịch đa nền tảng tự động, tối ưu hóa trích dẫn AI (GEO), bộ kiểm thử đột biến hai lớp và quy trình phân phối đa kênh an toàn.**
 
 ---
 
